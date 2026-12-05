@@ -167,6 +167,6 @@ This work was supported by the Key Research and Development Program of Heilongji
 For questions about the code or the RSHD dataset:
 
 - **Junrui Zeng** — 2165648225@qq.com (Gmail: zjricetea@gmail.com, may reply slowly)
-- **Bo Chen** (corresponding author) — cba04570@btch.edu.cn
+- **Bo Chen** (corresponding author) — chenbo.2024@tsinghua.org.cn
 
 If this repository helps your research, a ⭐ is appreciated.
