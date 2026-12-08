@@ -1,6 +1,6 @@
 # PGS²Net
 
-Code implementation of the **[A Physics-Guided Stage-Aware Frequency Spectral Network for Remote Sensing Image Dehazing](https://doi.org/10.1109/TGRS.2026.3755826)**
+Code implementation of the **[A Physics-Guided Stage-Aware Frequency Spectral Network for Remote Sensing Image Dehazing](https://ieeexplore.ieee.org/document/11806865)**
 
 ## Method
 
