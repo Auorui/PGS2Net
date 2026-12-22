@@ -5,6 +5,7 @@ Blog: https://blog.csdn.net/m0_62919535/article/details/166844021
 """
 from __future__ import annotations
 
+import re
 import os
 import shutil
 import sys
@@ -67,6 +68,9 @@ FORMAT_OPTIONS = {
     "TIF (*.tif)": ("TIFF", ".tif"),
 }
 
+def natural_key(path: Path):
+    return [int(t) if t.isdigit() else t.lower()
+            for t in re.split(r'(\d+)', str(path))]
 
 @dataclass
 class ImageRecord:
@@ -670,6 +674,7 @@ class ImageBatchRenamer(QMainWindow):
 
     def add_paths(self, paths: list[Path]) -> None:
         candidates = [path for path in paths if path.suffix.lower() in SUPPORTED_EXTENSIONS]
+        candidates.sort(key=natural_key)
         added = 0
         failed: list[str] = []
 
